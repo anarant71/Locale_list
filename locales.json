@@ -5,7 +5,7 @@
     "country": "Australia",
     "currency": "AUD / Австралийский доллар",
     "tld": ".au",
-    "flag": "🇦🇺"
+    "country_code": "au"
   },
   {
     "code": "en-GB",
@@ -13,7 +13,7 @@
     "country": "United Kingdom",
     "currency": "GBP / Фунт стерлингов",
     "tld": ".uk",
-    "flag": "🇬🇧"
+    "country_code": "gb"
   },
   {
     "code": "en-US",
@@ -21,7 +21,7 @@
     "country": "United States",
     "currency": "USD / Доллар США",
     "tld": ".us",
-    "flag": "🇺🇸"
+    "country_code": "us"
   },
   {
     "code": "de-DE",
@@ -29,7 +29,7 @@
     "country": "Germany",
     "currency": "EUR / Евро",
     "tld": ".de",
-    "flag": "🇩🇪"
+    "country_code": "de"
   },
   {
     "code": "fr-FR",
@@ -37,7 +37,7 @@
     "country": "France",
     "currency": "EUR / Евро",
     "tld": ".fr",
-    "flag": "🇫🇷"
+    "country_code": "fr"
   },
   {
     "code": "ja-JP",
@@ -45,7 +45,7 @@
     "country": "Japan",
     "currency": "JPY / Японская иена",
     "tld": ".jp",
-    "flag": "🇯🇵"
+    "country_code": "jp"
   },
   {
     "code": "zh-CN",
@@ -53,7 +53,7 @@
     "country": "China",
     "currency": "CNY / Китайский юань",
     "tld": ".cn",
-    "flag": "🇨🇳"
+    "country_code": "cn"
   },
   {
     "code": "ru-RU",
@@ -61,7 +61,7 @@
     "country": "Russia",
     "currency": "RUB / Российский рубль",
     "tld": ".ru",
-    "flag": "🇷🇺"
+    "country_code": "ru"
   },
   {
     "code": "ar-SA",
@@ -69,7 +69,7 @@
     "country": "Saudi Arabia",
     "currency": "SAR / Саудовский риал",
     "tld": ".sa",
-    "flag": "🇸🇦"
+    "country_code": "sa"
   },
   {
     "code": "hi-IN",
@@ -77,7 +77,7 @@
     "country": "India",
     "currency": "INR / Индийская рупия",
     "tld": ".in",
-    "flag": "🇮🇳"
+    "country_code": "in"
   },
   {
     "code": "pt-BR",
@@ -85,7 +85,7 @@
     "country": "Brazil",
     "currency": "BRL / Бразильский реал",
     "tld": ".br",
-    "flag": "🇧🇷"
+    "country_code": "br"
   },
   {
     "code": "ko-KR",
@@ -93,7 +93,7 @@
     "country": "South Korea",
     "currency": "KRW / Южнокорейская вона",
     "tld": ".kr",
-    "flag": "🇰🇷"
+    "country_code": "kr"
   },
   {
     "code": "it-IT",
@@ -101,7 +101,7 @@
     "country": "Italy",
     "currency": "EUR / Евро",
     "tld": ".it",
-    "flag": "🇮🇹"
+    "country_code": "it"
   },
   {
     "code": "es-ES",
@@ -109,7 +109,7 @@
     "country": "Spain",
     "currency": "EUR / Евро",
     "tld": ".es",
-    "flag": "🇪🇸"
+    "country_code": "es"
   },
   {
     "code": "nl-NL",
@@ -117,7 +117,7 @@
     "country": "Netherlands",
     "currency": "EUR / Евро",
     "tld": ".nl",
-    "flag": "🇳🇱"
+    "country_code": "nl"
   },
   {
     "code": "sv-SE",
@@ -125,7 +125,7 @@
     "country": "Sweden",
     "currency": "SEK / Шведская крона",
     "tld": ".se",
-    "flag": "🇸🇪"
+    "country_code": "se"
   },
   {
     "code": "nb-NO",
@@ -133,7 +133,7 @@
     "country": "Norway",
     "currency": "NOK / Норвежская крона",
     "tld": ".no",
-    "flag": "🇳🇴"
+    "country_code": "no"
   },
   {
     "code": "fi-FI",
@@ -141,7 +141,7 @@
     "country": "Finland",
     "currency": "EUR / Евро",
     "tld": ".fi",
-    "flag": "🇫🇮"
+    "country_code": "fi"
   },
   {
     "code": "da-DK",
@@ -149,7 +149,7 @@
     "country": "Denmark",
     "currency": "DKK / Датская крона",
     "tld": ".dk",
-    "flag": "🇩🇰"
+    "country_code": "dk"
   },
   {
     "code": "pl-PL",
@@ -157,7 +157,7 @@
     "country": "Poland",
     "currency": "PLN / Польский злотый",
     "tld": ".pl",
-    "flag": "🇵🇱"
+    "country_code": "pl"
   },
   {
     "code": "cs-CZ",
@@ -165,7 +165,7 @@
     "country": "Czech Republic",
     "currency": "CZK / Чешская крона",
     "tld": ".cz",
-    "flag": "🇨🇿"
+    "country_code": "cz"
   },
   {
     "code": "hu-HU",
@@ -173,7 +173,7 @@
     "country": "Hungary",
     "currency": "HUF / Венгерский форинт",
     "tld": ".hu",
-    "flag": "🇭🇺"
+    "country_code": "hu"
   },
   {
     "code": "ro-RO",
@@ -181,7 +181,7 @@
     "country": "Romania",
     "currency": "RON / Румынский лей",
     "tld": ".ro",
-    "flag": "🇷🇴"
+    "country_code": "ro"
   },
   {
     "code": "th-TH",
@@ -189,7 +189,7 @@
     "country": "Thailand",
     "currency": "THB / Таиландский бат",
     "tld": ".th",
-    "flag": "🇹🇭"
+    "country_code": "th"
   },
   {
     "code": "vi-VN",
@@ -197,7 +197,7 @@
     "country": "Vietnam",
     "currency": "VND / Вьетнамский донг",
     "tld": ".vn",
-    "flag": "🇻🇳"
+    "country_code": "vn"
   },
   {
     "code": "tr-TR",
@@ -205,7 +205,7 @@
     "country": "Turkey",
     "currency": "TRY / Турецкая лира",
     "tld": ".tr",
-    "flag": "🇹🇷"
+    "country_code": "tr"
   },
   {
     "code": "el-GR",
@@ -213,6 +213,6 @@
     "country": "Greece",
     "currency": "EUR / Евро",
     "tld": ".gr",
-    "flag": "🇬🇷"
+    "country_code": "gr"
   }
 ]

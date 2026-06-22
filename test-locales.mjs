@@ -43,6 +43,6 @@ describe('GET /locales', () => {
     assert.ok(typeof locale.country === 'string');
     assert.ok(typeof locale.currency === 'string');
     assert.ok(typeof locale.tld === 'string');
-    assert.ok(typeof locale.flag === 'string');
+    assert.ok(typeof locale.country_code === 'string');
   });
 });

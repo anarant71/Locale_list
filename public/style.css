@@ -1,0 +1,9 @@
+:root { --bg:#0f172a; --card:#1e293b; --line:#334155; --text:#e2e8f0; --accent:#6366f1; }
+body { background:var(--bg); color:var(--text); font-family:system-ui,sans-serif; padding:24px; }
+.search { width:100%; margin-bottom:12px; padding:10px 14px; border-radius:10px;
+          background:var(--card); color:var(--text); border:1px solid var(--line); }
+.locales { width:100%; border-collapse:collapse; }
+.locales th, .locales td { padding:10px 12px; text-align:left; border-bottom:1px solid var(--line); }
+.locales th { color:#8b98b1; font-size:13px; }
+.flag { font-size:20px; border-radius:3px; }
+.code { font-family:ui-monospace,monospace; font-weight:700; color:var(--accent); }

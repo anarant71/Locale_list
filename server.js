@@ -6,6 +6,13 @@ import { fileURLToPath } from 'node:url';
 const PORT = 3000;
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const LOCALES_PATH = path.join(__dirname, 'locales.json');
+const PUBLIC_DIR = path.join(__dirname, 'public');
+
+const MIME = {
+  '.html': 'text/html; charset=utf-8',
+  '.css': 'text/css',
+  '.js': 'application/javascript',
+};
 
 export function createServer(port = PORT) {
   const server = http.createServer((req, res) => {
@@ -25,8 +32,18 @@ export function createServer(port = PORT) {
       return;
     }
 
-    res.writeHead(404, { 'Content-Type': 'application/json' });
-    res.end(JSON.stringify({ error: 'Not found' }));
+    // Serve static files from public/
+    const filePath = req.url === '/' ? path.join(PUBLIC_DIR, 'index.html') : path.join(PUBLIC_DIR, req.url);
+    const ext = path.extname(filePath);
+    fs.readFile(filePath, (err, data) => {
+      if (err) {
+        res.writeHead(404, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ error: 'Not found' }));
+        return;
+      }
+      res.writeHead(200, { 'Content-Type': MIME[ext] || 'application/octet-stream' });
+      res.end(data);
+    });
   });
 
   return server;
