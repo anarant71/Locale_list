@@ -7,3 +7,5 @@ body { background:var(--bg); color:var(--text); font-family:system-ui,sans-serif
 .locales th { color:#8b98b1; font-size:13px; }
 .flag { font-size:20px; border-radius:3px; }
 .code { font-family:ui-monospace,monospace; font-weight:700; color:var(--accent); }
+.currency-code { font-weight:600; }
+.currency-name { font-size:11px; color:#8b98b1; display:block; }

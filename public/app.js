@@ -3,6 +3,14 @@ const search = document.getElementById('search');
 
 let locales = [];
 
+function renderCurrency(val) {
+  const parts = val.split(' / ');
+  if (parts.length === 2) {
+    return `<span class="currency-code">${parts[0]}</span><span class="currency-name">${parts[1]}</span>`;
+  }
+  return val;
+}
+
 function render(filter) {
   const q = filter.toLowerCase();
   const rows = locales
@@ -15,7 +23,7 @@ function render(filter) {
       <td class="code">${l.code}</td>
       <td>${l.language}</td>
       <td>${l.country}</td>
-      <td>${l.currency}</td>
+      <td>${renderCurrency(l.currency)}</td>
       <td>${l.tld}</td>
     </tr>`)
     .join('');
