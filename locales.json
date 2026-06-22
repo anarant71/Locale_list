@@ -1,0 +1,218 @@
+[
+  {
+    "code": "en-AU",
+    "language": "English",
+    "country": "Australia",
+    "currency": "AUD / Австралийский доллар",
+    "tld": ".au",
+    "flag": "🇦🇺"
+  },
+  {
+    "code": "en-GB",
+    "language": "English",
+    "country": "United Kingdom",
+    "currency": "GBP / Фунт стерлингов",
+    "tld": ".uk",
+    "flag": "🇬🇧"
+  },
+  {
+    "code": "en-US",
+    "language": "English",
+    "country": "United States",
+    "currency": "USD / Доллар США",
+    "tld": ".us",
+    "flag": "🇺🇸"
+  },
+  {
+    "code": "de-DE",
+    "language": "German",
+    "country": "Germany",
+    "currency": "EUR / Евро",
+    "tld": ".de",
+    "flag": "🇩🇪"
+  },
+  {
+    "code": "fr-FR",
+    "language": "French",
+    "country": "France",
+    "currency": "EUR / Евро",
+    "tld": ".fr",
+    "flag": "🇫🇷"
+  },
+  {
+    "code": "ja-JP",
+    "language": "Japanese",
+    "country": "Japan",
+    "currency": "JPY / Японская иена",
+    "tld": ".jp",
+    "flag": "🇯🇵"
+  },
+  {
+    "code": "zh-CN",
+    "language": "Chinese",
+    "country": "China",
+    "currency": "CNY / Китайский юань",
+    "tld": ".cn",
+    "flag": "🇨🇳"
+  },
+  {
+    "code": "ru-RU",
+    "language": "Russian",
+    "country": "Russia",
+    "currency": "RUB / Российский рубль",
+    "tld": ".ru",
+    "flag": "🇷🇺"
+  },
+  {
+    "code": "ar-SA",
+    "language": "Arabic",
+    "country": "Saudi Arabia",
+    "currency": "SAR / Саудовский риал",
+    "tld": ".sa",
+    "flag": "🇸🇦"
+  },
+  {
+    "code": "hi-IN",
+    "language": "Hindi",
+    "country": "India",
+    "currency": "INR / Индийская рупия",
+    "tld": ".in",
+    "flag": "🇮🇳"
+  },
+  {
+    "code": "pt-BR",
+    "language": "Portuguese",
+    "country": "Brazil",
+    "currency": "BRL / Бразильский реал",
+    "tld": ".br",
+    "flag": "🇧🇷"
+  },
+  {
+    "code": "ko-KR",
+    "language": "Korean",
+    "country": "South Korea",
+    "currency": "KRW / Южнокорейская вона",
+    "tld": ".kr",
+    "flag": "🇰🇷"
+  },
+  {
+    "code": "it-IT",
+    "language": "Italian",
+    "country": "Italy",
+    "currency": "EUR / Евро",
+    "tld": ".it",
+    "flag": "🇮🇹"
+  },
+  {
+    "code": "es-ES",
+    "language": "Spanish",
+    "country": "Spain",
+    "currency": "EUR / Евро",
+    "tld": ".es",
+    "flag": "🇪🇸"
+  },
+  {
+    "code": "nl-NL",
+    "language": "Dutch",
+    "country": "Netherlands",
+    "currency": "EUR / Евро",
+    "tld": ".nl",
+    "flag": "🇳🇱"
+  },
+  {
+    "code": "sv-SE",
+    "language": "Swedish",
+    "country": "Sweden",
+    "currency": "SEK / Шведская крона",
+    "tld": ".se",
+    "flag": "🇸🇪"
+  },
+  {
+    "code": "nb-NO",
+    "language": "Norwegian",
+    "country": "Norway",
+    "currency": "NOK / Норвежская крона",
+    "tld": ".no",
+    "flag": "🇳🇴"
+  },
+  {
+    "code": "fi-FI",
+    "language": "Finnish",
+    "country": "Finland",
+    "currency": "EUR / Евро",
+    "tld": ".fi",
+    "flag": "🇫🇮"
+  },
+  {
+    "code": "da-DK",
+    "language": "Danish",
+    "country": "Denmark",
+    "currency": "DKK / Датская крона",
+    "tld": ".dk",
+    "flag": "🇩🇰"
+  },
+  {
+    "code": "pl-PL",
+    "language": "Polish",
+    "country": "Poland",
+    "currency": "PLN / Польский злотый",
+    "tld": ".pl",
+    "flag": "🇵🇱"
+  },
+  {
+    "code": "cs-CZ",
+    "language": "Czech",
+    "country": "Czech Republic",
+    "currency": "CZK / Чешская крона",
+    "tld": ".cz",
+    "flag": "🇨🇿"
+  },
+  {
+    "code": "hu-HU",
+    "language": "Hungarian",
+    "country": "Hungary",
+    "currency": "HUF / Венгерский форинт",
+    "tld": ".hu",
+    "flag": "🇭🇺"
+  },
+  {
+    "code": "ro-RO",
+    "language": "Romanian",
+    "country": "Romania",
+    "currency": "RON / Румынский лей",
+    "tld": ".ro",
+    "flag": "🇷🇴"
+  },
+  {
+    "code": "th-TH",
+    "language": "Thai",
+    "country": "Thailand",
+    "currency": "THB / Таиландский бат",
+    "tld": ".th",
+    "flag": "🇹🇭"
+  },
+  {
+    "code": "vi-VN",
+    "language": "Vietnamese",
+    "country": "Vietnam",
+    "currency": "VND / Вьетнамский донг",
+    "tld": ".vn",
+    "flag": "🇻🇳"
+  },
+  {
+    "code": "tr-TR",
+    "language": "Turkish",
+    "country": "Turkey",
+    "currency": "TRY / Турецкая лира",
+    "tld": ".tr",
+    "flag": "🇹🇷"
+  },
+  {
+    "code": "el-GR",
+    "language": "Greek",
+    "country": "Greece",
+    "currency": "EUR / Евро",
+    "tld": ".gr",
+    "flag": "🇬🇷"
+  }
+]
